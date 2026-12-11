@@ -71,7 +71,7 @@ class MainActivity : Activity() {
             setBackgroundColor(Color.BLACK)
             addView(
                 grid,
-                ScrollView.LayoutParams(-1, -2)
+                ViewGroup.LayoutParams(-1, -2)
             )
         }
 
