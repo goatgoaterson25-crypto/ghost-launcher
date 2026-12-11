@@ -3,14 +3,15 @@
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
 
     <application
-        android:label="Ghost"
-        android:icon="@drawable/ic_ghost"
-        android:theme="@style/Theme.Ghost"
-        android:allowBackup="false">
+        android:allowBackup="false"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Ghost">
 
         <activity
             android:name=".MainActivity"
-            android:exported="true">
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait">
 
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
@@ -18,7 +19,6 @@
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
-
         </activity>
     </application>
 </manifest>
