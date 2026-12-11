@@ -166,7 +166,6 @@ class MainActivity : Activity() {
         for (app in apps) {
             try {
                 val icon = pm.getApplicationIcon(app).mutate()
-                icon.setColorFilter(Color.WHITE, PorterDuff.Mode.SRC_IN)
 
                 val image = ImageView(this).apply {
                     setImageDrawable(icon)
